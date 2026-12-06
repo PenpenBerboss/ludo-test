@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Master",
+  "description": "Le jeu de Ludo classique avec plateau 15x15 interactif, dé 3D animé, pions dynamiques, intelligence artificielle et multijoueur local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
